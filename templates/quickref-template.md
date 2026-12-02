@@ -33,3 +33,15 @@
 command --first-argument \
   --second-argument value
 ```
+
+### 集成指令序列
+
+指令功能
+
+```bash
+SOURCE_DIR="SOURCE_DIR"
+TARGET_DIR="TARGET_DIR"
+
+mkdir -p "$TARGET_DIR"
+cp -a "$SOURCE_DIR/." "$TARGET_DIR/"
+```
